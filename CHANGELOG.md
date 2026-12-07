@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.3](https://github.com/RockefellerArchiveCenter/born_digital_validation/compare/v1.0.2...v1.0.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([9ed17a2](https://github.com/RockefellerArchiveCenter/born_digital_validation/commit/9ed17a27d24cf70dd2c78ac4e059fa7ef17f9588))
+* **deps:** Scheduled dependency updates ([9ed17a2](https://github.com/RockefellerArchiveCenter/born_digital_validation/commit/9ed17a27d24cf70dd2c78ac4e059fa7ef17f9588))
+* **deps:** Scheduled dependency updates ([1bf2612](https://github.com/RockefellerArchiveCenter/born_digital_validation/commit/1bf261275f12c08d5b4afead5eb50ae43214c0e0))
+* **deps:** Scheduled dependency updates ([1bf2612](https://github.com/RockefellerArchiveCenter/born_digital_validation/commit/1bf261275f12c08d5b4afead5eb50ae43214c0e0))
+* **deps:** Scheduled dependency updates ([b442ceb](https://github.com/RockefellerArchiveCenter/born_digital_validation/commit/b442ceb98b8915d953c418e01c9fc1961fd6ba3f))
+
 ## [1.0.2](https://github.com/RockefellerArchiveCenter/born_digital_validation/compare/v1.0.1...v1.0.2) (2026-11-19)
 
 
